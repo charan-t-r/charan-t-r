@@ -6,6 +6,7 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=charan-t-r&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/charan-t-r)
 [![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-2ea44f?style=flat-square)](https://github.com/charan-t-r)
 [![Email](https://img.shields.io/badge/Email-charantrcharantr%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:charantrcharantr@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Charan%20T%20R-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charan-tr-aiml/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40vinsmoke__charu-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/vinsmoke_charu)
 
 </div>
